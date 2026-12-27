@@ -27,12 +27,15 @@ Lets Claude Code hand long videos and web research to a second AI, then read onl
 <td width="50%" valign="top">
 <a href="https://towhid-ul.me/work/aich-flow/"><img src="images/aich-flow.png" alt="The AICH FLOW dashboard with sample data" width="100%"></a>
 <h3><a href="https://towhid-ul.me/work/aich-flow/">AICH FLOW</a></h3>
-Voice typing for Windows. Hold one key and speak in Bangla, English or both, and the text appears where you are typing. Designed by me, built with an AI assistant.
+Voice typing for Windows. Hold one key and speak in Bangla, English or both, and the text appears where you are typing. Designed by me, built with an AI assistant. <a href="https://github.com/T0wh1dul/aich-flow">See the code</a>.
 </td>
 </tr>
 </table>
 
-Also: **[CSV cleaner](https://github.com/T0wh1dul/csv-normalizer)**, a small tool that repairs broken text in a spreadsheet file and shows you before and after.
+More tools:
+
+- **[LinkedIn Profile Finder](https://github.com/T0wh1dul/linkedin-profile-finder)** finds the likely LinkedIn profile for each person on a list, and says how sure it is.
+- **[CSV cleaner](https://github.com/T0wh1dul/csv-normalizer)** repairs broken text in a spreadsheet file and shows you before and after.
 
 ## Data projects
 
